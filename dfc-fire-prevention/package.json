@@ -19,5 +19,13 @@
   "devDependencies": {
     "typescript": "^5.9.3",
     "vue-tsc": "^3.3.10"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.1.2"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
